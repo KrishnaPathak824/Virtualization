@@ -1,7 +1,5 @@
 # TASK 1
 
----
-
 ## 1. Install a Type 2 Hypervisor
 
 **Downloaded and Installed VMWare Workstation**
@@ -63,11 +61,11 @@ Installing Proxmox VE by setting root password and email
 
 The Proxmox console after boot displays the IP address that can be used to access proxmox UI
 
-![Alt Text](/materials/que1/Step12.png)
+![Alt Text](/materials/que1/step12.png)
 
 The IP address can be used to access the Proxmox UI in the local host machine
 
-![Alt Text](/materials/que1/Step13.png)
+![Alt Text](/materials/que1/step13.png)
 ![Alt Text](/materials/que1/Step16.png)
 
 ---
@@ -91,6 +89,6 @@ The virtual machine was setup and the internet access was also checked
 
 ![Alt Text](/materials/que1/Step20.png)
 
-![Alt Text](/materials/que1/Step15.png)
+![Alt Text](/materials/que1/step15.png)
 
 ---

@@ -1,7 +1,5 @@
 # TASK 2
 
----
-
 ## 1. Create a Virtual Machine and Install Fedora with LVM
 
 #### 1. Downloaded Fedora Server ISO
