@@ -54,12 +54,12 @@ THe commands df -h and lsblk are checked to see the existing disk and their size
 
 Virtual Hard Disk is added to the virtual machine after shutting down the VM.
 
-![Alt Text](/materials/que2/Step15.png)
+![Alt Text](/materials/que2/step15.png)
 ![Alt Text](/materials/que2/Step16.png)
 
 The lsblk command is used to identify the new disk
 
-![Alt Text](/materials/que2/Step17.png)
+![Alt Text](/materials/que2/step17.png)
 
 The new disk is configured as a Physical volume
 
@@ -75,7 +75,7 @@ The root's logical volume is extended by 5GB
 
 The filesystem of the root is also resized to the new space
 
-![Alt Text](/materials/que2/Step21.png)
+![Alt Text](/materials/que2/step21.png)
 
 The new size of the root partition is checked
 

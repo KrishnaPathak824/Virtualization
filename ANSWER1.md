@@ -53,7 +53,7 @@ Proxmox installer booted while starting the vm
 Installing Proxmox VE by setting root password and email
 
 ![Alt Text](/materials/que1/Step10.png)
-![Alt Text](/materials/que1/Step11.png)
+![Alt Text](/materials/que1/step11.png)
 
 ---
 
